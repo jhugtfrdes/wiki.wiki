@@ -1,3 +1,4 @@
+([Voltar á página principal](Home))
 # Sintaxe extendida do Markdown
 
 ## Tabelas
