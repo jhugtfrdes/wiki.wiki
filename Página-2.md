@@ -8,3 +8,22 @@ Numero | Nome | Código Postal | Morada
 123    | Antonio | 2000    | Lisboa
 
 
+## Emojis
+
+Com o sinal de :thumbsup:
+
+## Listas de tarefas
+
+- [ ] tarefa a fazer
+- [x] tarefa já feita
+
+## Alertas
+
+> [!NOTE]
+> Uma nota
+
+> [!IMPORTANT]
+> uma nota importante
+
+> [!WARNING]
+> um aviso
